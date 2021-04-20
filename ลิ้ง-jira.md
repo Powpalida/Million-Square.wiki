@@ -1,0 +1,1 @@
+https://powpalida.atlassian.net/secure/RapidBoard.jspa?rapidView=2&projectKey=MIL&view=planning.nodetail&issueLimit=100&atlOrigin=eyJpIjoiNWY4ZTZiM2E5MDJjNDllZDk3OTYyN2I4NTJiMmE3YzEiLCJwIjoiaiJ9
