@@ -1,2 +1,2 @@
-#Welcome to the Million-Square wiki!
+Welcome to the Million-Square wiki!
 
